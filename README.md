@@ -34,4 +34,4 @@ o
 
 📄 CV
 
-o        [Download My CV]
+o        [Download My CV]https://github.com/sinethembakhumalo33/CV/blob/main/SINETHEMBA_KHUMALO_INTERNSHIP_CV.pdf 
